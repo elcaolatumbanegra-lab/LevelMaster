@@ -24,8 +24,9 @@ juce_add_plugin(LevelMaster
     COPY_PLUGIN_AFTER_BUILD TRUE)
 
 target_sources(LevelMaster PRIVATE
-    Source/PluginProcessor.cpp
-    Source/PluginProcessor.h)
+PluginProcessor.cpp
+PluginProcessor.h)
+   
 
 target_compile_definitions(LevelMaster PUBLIC
     JUCE_WEB_BROWSER=0
